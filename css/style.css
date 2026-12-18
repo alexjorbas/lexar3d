@@ -343,13 +343,14 @@
   width: 35%;
   margin:auto auto ;  
   border-radius: 100% 100% 100% 100%;
-  border: 1px solid rgba( 0, 255,  0, 0.2);
   overflow: hidden;
   position: relative;
   transition: all 0.5s;
   animation: transform-7 5s infinite alternate;
   transform: perspective(-400px) rotateY(0deg);
   object-fit: contain;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 5%, transparent 80%);
+  mask-image: radial-gradient(ellipse at center, #000 5%, transparent 80%);
 }
 
 
@@ -358,6 +359,8 @@
   width: 100%;
   height: auto;
   filter: blur(20px);
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 10%, transparent 80%);
+  mask-image: radial-gradient(ellipse at center, #000 10%, transparent 80%);
 }
 
 .TEXTmorph {
